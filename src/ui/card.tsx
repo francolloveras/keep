@@ -1,3 +1,4 @@
+import { cx } from '@/lib/utils'
 import type { IconName } from '@/ui/icon'
 import Icon from '@/ui/icon'
 
@@ -26,6 +27,6 @@ export function CardSubtitle({ children }: { children: React.ReactNode }) {
   return <p className="mb-1 text-xs uppercase tracking-widest text-gray-700">{children}</p>
 }
 
-export function CardBody({ children }: { children: React.ReactNode }) {
-  return <div className="p-6">{children}</div>
+export function CardBody({ className, children }: { className?: string; children: React.ReactNode }) {
+  return <div className={cx('p-6', [className])}>{children}</div>
 }
