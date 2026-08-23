@@ -3,7 +3,7 @@ import type { IconName } from '@/ui/icon'
 import Icon from '@/ui/icon'
 
 export default function Card({ children }: { children: React.ReactNode }) {
-  return <div className="rounded-xl bg-white border-neutral-200 border">{children}</div>
+  return <div className="rounded-xl shadow-xs bg-white border-neutral-200 border">{children}</div>
 }
 
 export function CardHeader({ icon, children }: { icon?: IconName; children: React.ReactNode }) {
@@ -12,7 +12,7 @@ export function CardHeader({ icon, children }: { icon?: IconName; children: Reac
       <div>{children}</div>
       {icon && (
         <div>
-          <Icon icon={icon} className="size-5 text-violet-500" />
+          <Icon icon={icon} className="size-5 text-green-500" />
         </div>
       )}
     </div>
