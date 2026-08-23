@@ -1,5 +1,5 @@
 import { cx } from '@/lib/utils'
-import { Bookmark, CreditCard, DollarSign, Home, Settings, User } from 'lucide-react'
+import { Bookmark, ChevronLeft, ChevronRight, CreditCard, DollarSign, Home, Settings, Tv, User } from 'lucide-react'
 
 export default function Icon({
   icon,
@@ -25,9 +25,12 @@ export type IconName = keyof typeof iconMap
 
 const iconMap = {
   bookmark: Bookmark,
+  chevronLeft: ChevronLeft,
+  chevronRight: ChevronRight,
   creditCard: CreditCard,
   dollarSign: DollarSign,
   home: Home,
   settings: Settings,
+  tv: Tv,
   user: User,
 }
