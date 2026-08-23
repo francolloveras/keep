@@ -1,11 +1,14 @@
+import { cx } from '@/lib/utils'
 import { Bookmark, CreditCard, Home } from 'lucide-react'
 
 export default function Icon({
   icon,
+  className,
   strokeWidth,
   ref,
 }: {
   icon: IconName
+  className?: string
   strokeWidth?: number
   ref?: React.Ref<SVGSVGElement>
 }) {
@@ -15,7 +18,7 @@ export default function Icon({
     throw new Error(`Icon "${icon}" not found.`)
   }
 
-  return <IconComponent ref={ref} strokeWidth={strokeWidth} />
+  return <IconComponent ref={ref} strokeWidth={strokeWidth} className={cx(className)} />
 }
 
 export type IconName = keyof typeof iconMap
