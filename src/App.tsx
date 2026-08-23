@@ -1,4 +1,5 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
+import LinkButton from '@/ui/link-button'
 
 export default function App() {
   return (
@@ -19,7 +20,20 @@ export default function App() {
           <CardSubtitle>Accesos rápidos</CardSubtitle>
           <CardTitle>¿Qué querés hacer?</CardTitle>
         </CardHeader>
-        <CardBody>Gráfico con el resumen total</CardBody>
+        <CardBody className="grid grid-cols-4">
+          <LinkButton href="#" icon="dollarSign">
+            Mis gastos
+          </LinkButton>
+          <LinkButton href="#" icon="creditCard">
+            Mis tarjetas
+          </LinkButton>
+          <LinkButton href="#" icon="user">
+            Mi perfil
+          </LinkButton>
+          <LinkButton href="#" icon="settings">
+            Configuración
+          </LinkButton>
+        </CardBody>
       </Card>
     </div>
   )
