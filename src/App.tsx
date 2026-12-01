@@ -21,7 +21,7 @@ export default function App() {
       <Card>
         <CardHeader icon="bookmark">
           <CardSubtitle>Accesos rápidos</CardSubtitle>
-          <CardTitle>¿Qué querés hacer?</CardTitle>
+          <CardTitle>Gestiona tu cuenta</CardTitle>
         </CardHeader>
         <CardBody className="grid grid-cols-4 gap-y-6 gap-x-3">
           <LinkButton href="#" icon="dollarSign">
