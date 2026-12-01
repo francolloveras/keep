@@ -12,6 +12,10 @@ body {
   font-family: 'Geist', sans-serif;
 }
 
+button {
+  cursor: pointer;
+}
+
 @layer base {
   body {
     @apply bg-neutral-100;

@@ -124,7 +124,7 @@ export default function Chart() {
           aria-label="Mes anterior"
           disabled={!hasData(previousMonth)}
           onClick={() => changeMonth(-1)}
-          className="cursor-pointer grid size-10 place-content-center rounded-xl bg-indigo-50 text-indigo-600 transition-colors enabled:hover:bg-indigo-100 disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid size-10 place-content-center rounded-xl bg-indigo-50 text-indigo-600 transition-colors enabled:hover:bg-indigo-100 disabled:cursor-not-allowed disabled:opacity-40"
         >
           <Icon icon="chevronLeft" className="size-5" />
         </button>
@@ -136,7 +136,7 @@ export default function Chart() {
           aria-label="Mes siguiente"
           disabled={!hasData(nextMonth)}
           onClick={() => changeMonth(1)}
-          className="cursor-pointer grid size-10 place-content-center rounded-xl bg-indigo-50 text-indigo-600 transition-colors enabled:hover:bg-indigo-100 disabled:cursor-not-allowed disabled:opacity-40"
+          className="grid size-10 place-content-center rounded-xl bg-indigo-50 text-indigo-600 transition-colors enabled:hover:bg-indigo-100 disabled:cursor-not-allowed disabled:opacity-40"
         >
           <Icon icon="chevronRight" className="size-5" />
         </button>
