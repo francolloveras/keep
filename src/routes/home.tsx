@@ -2,13 +2,14 @@ import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
 import LinkButton from '@/ui/link-button'
 import Chart from '@/components/chart'
 import { PATHS } from '@/lib/const'
+import user from '@/lib/user.json'
 
 export default function Dashboard() {
   return (
     <div className="space-y-6">
       <div>
         <p className="text-sm text-neutral-600">Bienvenido,</p>
-        <h3 className="font-medium text-2xl">Franco Lloveras</h3>
+        <h3 className="font-medium text-2xl">{user.name}</h3>
       </div>
       <Card>
         <CardHeader icon="creditCard">

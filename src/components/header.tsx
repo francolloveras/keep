@@ -1,6 +1,8 @@
 import Logo from '@/components/logo'
 import { PATHS } from '@/lib/const'
 import { Link } from 'react-router-dom'
+import user from '@/lib/user.json'
+import { getInitials } from '@/lib/utils'
 
 export default function Header() {
   return (
@@ -12,9 +14,9 @@ export default function Header() {
         <Link
           to={PATHS.profile}
           aria-label="Mi perfil"
-          className="rounded-full bg-indigo-600 size-8 grid place-content-center text-indigo-100"
+          className="rounded-full bg-indigo-600 size-9 grid place-content-center text-indigo-100"
         >
-          FL
+          {getInitials(user.name)}
         </Link>
       </div>
     </header>

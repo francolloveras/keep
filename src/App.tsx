@@ -1,6 +1,7 @@
 import { PATHS } from '@/lib/const'
 import { Route, Routes } from 'react-router-dom'
 import Dashboard from '@/routes/home'
+import Profile from '@/routes/profile'
 import ComingSoon from '@/routes/coming-soon'
 import NotFound from '@/routes/not-found'
 
@@ -11,7 +12,7 @@ export default function App() {
       <Route path={PATHS.expenses} element={<ComingSoon title="Mis gastos" />} />
       <Route path={PATHS.services} element={<ComingSoon title="Mis servicios" />} />
       <Route path={PATHS.cards} element={<ComingSoon title="Mis tarjetas" />} />
-      <Route path={PATHS.profile} element={<ComingSoon title="Perfil" />} />
+      <Route path={PATHS.profile} element={<Profile />} />
       <Route path={PATHS.settings} element={<ComingSoon title="Configuración" />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
