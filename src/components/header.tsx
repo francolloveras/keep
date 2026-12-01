@@ -7,7 +7,7 @@ export default function Header() {
         <a href="/">
           <Logo />
         </a>
-        <div className="rounded-full bg-green-600 size-8 grid place-content-center text-green-100">FL</div>
+        <div className="rounded-full bg-indigo-600 size-8 grid place-content-center text-indigo-100">FL</div>
       </div>
     </header>
   )

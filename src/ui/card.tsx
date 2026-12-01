@@ -12,7 +12,7 @@ export function CardHeader({ icon, children }: { icon?: IconName; children: Reac
       <div>{children}</div>
       {icon && (
         <div>
-          <Icon icon={icon} className="size-5 text-green-500" />
+          <Icon icon={icon} className="size-5 text-indigo-500" />
         </div>
       )}
     </div>
