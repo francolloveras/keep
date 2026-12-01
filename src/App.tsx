@@ -1,12 +1,8 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
 import LinkButton from '@/ui/link-button'
-import Currency from '@/ui/currency'
 import Chart from '@/components/chart'
 
 export default function App() {
-  const total = 335801.84
-  const totalUSD = 0
-
   return (
     <div className="space-y-6">
       <div>
@@ -19,10 +15,6 @@ export default function App() {
           <CardTitle>Total gastado</CardTitle>
         </CardHeader>
         <CardBody className="space-y-6">
-          <div>
-            <Currency value={total} className="text-lg font-medium" />
-            <Currency value={totalUSD} currency="USD" className="text-lg font-medium" />
-          </div>
           <Chart />
         </CardBody>
       </Card>
