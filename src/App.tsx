@@ -1,6 +1,7 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
 import LinkButton from '@/ui/link-button'
 import Chart from '@/components/chart'
+import { PATHS } from '@/lib/const'
 
 export default function App() {
   return (
@@ -24,19 +25,19 @@ export default function App() {
           <CardTitle>Gestiona tu cuenta</CardTitle>
         </CardHeader>
         <CardBody className="grid grid-cols-4 gap-y-6 gap-x-3">
-          <LinkButton href="#" icon="dollarSign">
+          <LinkButton href={PATHS.expenses} icon="dollarSign">
             Mis gastos
           </LinkButton>
-          <LinkButton href="#" icon="tv">
+          <LinkButton href={PATHS.services} icon="tv">
             Mis servicios
           </LinkButton>
-          <LinkButton href="#" icon="creditCard">
+          <LinkButton href={PATHS.cards} icon="creditCard">
             Mis tarjetas
           </LinkButton>
-          <LinkButton href="#" icon="user">
+          <LinkButton href={PATHS.profile} icon="user">
             Mi perfil
           </LinkButton>
-          <LinkButton href="#" icon="settings">
+          <LinkButton href={PATHS.settings} icon="settings">
             Configuración
           </LinkButton>
         </CardBody>
