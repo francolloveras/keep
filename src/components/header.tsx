@@ -1,16 +1,21 @@
 import Logo from '@/components/logo'
 import { PATHS } from '@/lib/const'
+import { Link } from 'react-router-dom'
 
 export default function Header() {
   return (
     <header className="border-b bg-white border-neutral-200 py-4">
       <div className="flex justify-between items-center max-w-lg md:max-w-2xl mx-auto">
-        <a href={PATHS.home}>
+        <Link to={PATHS.home} aria-label="Inicio">
           <Logo />
-        </a>
-        <a href={PATHS.profile} className="rounded-full bg-indigo-600 size-8 grid place-content-center text-indigo-100">
+        </Link>
+        <Link
+          to={PATHS.profile}
+          aria-label="Mi perfil"
+          className="rounded-full bg-indigo-600 size-8 grid place-content-center text-indigo-100"
+        >
           FL
-        </a>
+        </Link>
       </div>
     </header>
   )
