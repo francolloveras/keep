@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import Currency from '@/ui/currency'
 import Icon from '@/ui/icon'
-import data from '@/lib/data.json'
+import expenses from '@/lib/expenses'
 
 const installmentTotals = new Map<string, number>()
 
-for (const bill of data) {
+for (const bill of expenses) {
   const firstDueDate = new Date(`${bill.dueDate}T00:00:00`)
   const monthlyAmount = bill.amount / bill.installments
 

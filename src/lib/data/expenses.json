@@ -1,0 +1,101 @@
+[
+  {
+    "id": "laptop",
+    "concept": "Notebook",
+    "card": "Visa",
+    "monthOffset": -3,
+    "dueDay": 9,
+    "amount": 1450000,
+    "installments": 12
+  },
+  {
+    "id": "groceries",
+    "concept": "Compras del supermercado",
+    "card": "Mastercard",
+    "monthOffset": -1,
+    "dueDay": 5,
+    "amount": 187500,
+    "installments": 1
+  },
+  {
+    "id": "appliances",
+    "concept": "Electrodomésticos",
+    "card": "Visa",
+    "monthOffset": -2,
+    "dueDay": 15,
+    "amount": 560000,
+    "installments": 6
+  },
+  {
+    "id": "home-purchase",
+    "concept": "Compras para el hogar",
+    "card": "Mastercard",
+    "monthOffset": 0,
+    "dueDay": 3,
+    "amount": 96500,
+    "installments": 1
+  },
+  {
+    "id": "phone",
+    "concept": "Teléfono celular",
+    "card": "Visa",
+    "monthOffset": -4,
+    "dueDay": 21,
+    "amount": 820000,
+    "installments": 9
+  },
+  {
+    "id": "repairs",
+    "concept": "Reparaciones del hogar",
+    "card": "Mastercard",
+    "monthOffset": -1,
+    "dueDay": 12,
+    "amount": 224000,
+    "installments": 3
+  },
+  {
+    "id": "trip",
+    "concept": "Viaje",
+    "card": "Prestamo",
+    "monthOffset": -5,
+    "dueDay": 18,
+    "amount": 2100000,
+    "installments": 12
+  },
+  {
+    "id": "clothing",
+    "concept": "Indumentaria",
+    "card": "Mastercard",
+    "monthOffset": -3,
+    "dueDay": 26,
+    "amount": 132000,
+    "installments": 3
+  },
+  {
+    "id": "pharmacy",
+    "concept": "Farmacia",
+    "card": "Visa",
+    "monthOffset": 0,
+    "dueDay": 11,
+    "amount": 36000,
+    "installments": 1
+  },
+  {
+    "id": "monitor",
+    "concept": "Monitor",
+    "card": "Visa",
+    "monthOffset": -1,
+    "dueDay": 16,
+    "amount": 450000,
+    "installments": 6
+  },
+  {
+    "id": "gifts",
+    "concept": "Regalos",
+    "card": "Mastercard",
+    "monthOffset": 1,
+    "dueDay": 8,
+    "amount": 105000,
+    "installments": 3
+  }
+]
