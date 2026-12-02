@@ -68,7 +68,7 @@ export default function Profile() {
           </dl>
         </CardBody>
       </Card>
-      <button className="inline-flex items-center justify-center gap-x-2 w-full bg-red-600 text-white shadow-xs py-2 px-4 rounded-xl hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
+      <button className="inline-flex items-center justify-center gap-x-2 w-full bg-red-500 text-white shadow-xs py-2 px-4 rounded-xl hover:bg-red-600 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2">
         <Icon icon="logout" className="size-3.5" strokeWidth={3} />
         Cerrar sesión
       </button>
