@@ -103,6 +103,7 @@ export default function Expenses() {
           <CardTitle>Gastos y compras</CardTitle>
         </CardHeader>
         <CardBody className="space-y-3">
+          <p className="text-xs font-medium text-neutral-600">Método de pago</p>
           <div className="flex gap-2 overflow-x-auto pb-1" role="group" aria-label="Filtrar por medio de pago">
             <button
               type="button"
@@ -209,6 +210,7 @@ export default function Expenses() {
                         {expense.progress.paid} de {expense.installments}{' '}
                         {expense.progress.paid === 1 ? 'cuota pagada' : 'cuotas pagadas'}
                       </span>
+                      <span>&bull;</span>
                       <span>
                         {expense.progress.remaining === 0
                           ? 'Sin cuotas pendientes'
