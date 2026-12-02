@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "brand": "Visa",
+    "lastDigits": "1234",
+    "expiry": "12/24"
+  },
+  {
+    "id": 2,
+    "brand": "MasterCard",
+    "lastDigits": "5678",
+    "expiry": "11/23"
+  }
+]
