@@ -1,77 +1,31 @@
-# React + TypeScript + Vite
+![Demo picture](https://www.francolloveras.com/keep/demo.png)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Keep your money controlled a finance dashboard. It brings expenses, payment cards, services, and account details together in one place.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dashboard with a monthly spending chart based on installment schedules.
+- Expense list with payment-method and payment-status filters.
+- Estimated paid and remaining installments, due dates, and installment amounts.
+- Card list with Visa and Mastercard logos.
+- Services list with provider logos and prices in their configured currencies.
+- Profile and settings pages.
+- Responsive interface with reusable cards and navigation.
 
-## React Compiler
+This is a demo and uses local mock data only. Expense due dates are generated relative to the current month so the sample data stays useful over time. Installment payment status is estimated from due dates; it does not represent actual payment records. Adding and editing records and preferences are not implemented.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Tech stack
 
-Note: This will impact Vite dev & build performances.
+- React 19
+- TypeScript
+- Vite
+- Tailwind CSS 4
+- React Router 7
+- Lucide React
+- Bun for dependency management and scripts
 
-## Expanding the ESLint configuration
+## License
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+All rights reserved. This project is available for viewing and demonstration purposes only. No permission is granted to copy, modify, distribute, or reuse the software. See [LICENSE.md](./LICENSE.md).
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
-```
+Brand names and logos belong to their respective owners and are used to identify demo payment methods and services.
