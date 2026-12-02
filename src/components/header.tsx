@@ -1,7 +1,7 @@
 import Logo from '@/components/logo'
 import { PATHS } from '@/lib/const'
 import { Link } from 'react-router-dom'
-import user from '@/lib/user.json'
+import user from '@/lib/data/user.json'
 import { getInitials } from '@/lib/utils'
 
 export default function Header() {

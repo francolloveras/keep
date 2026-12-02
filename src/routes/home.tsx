@@ -2,7 +2,7 @@ import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
 import LinkButton from '@/ui/link-button'
 import Chart from '@/components/chart'
 import { PATHS } from '@/lib/const'
-import user from '@/lib/user.json'
+import user from '@/lib/data/user.json'
 
 export default function Dashboard() {
   return (

@@ -1,5 +1,5 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
-import user from '@/lib/user.json'
+import user from '@/lib/data/user.json'
 import { getInitials } from '@/lib/utils'
 import Icon from '@/ui/icon'
 

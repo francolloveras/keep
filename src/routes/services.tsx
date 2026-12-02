@@ -1,5 +1,5 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
-import services from '@/lib/services.json'
+import services from '@/lib/data/services.json'
 import Icon from '@/ui/icon'
 import Currency from '@/ui/currency'
 import type { IconName } from '@/ui/icon'

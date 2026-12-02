@@ -1,6 +1,6 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
 import Icon from '@/ui/icon'
-import cards from '@/lib/cards.json'
+import cards from '@/lib/data/cards.json'
 import mastercard from '@/assets/logos/mastercard.svg'
 import visa from '@/assets/logos/visa.svg'
 
