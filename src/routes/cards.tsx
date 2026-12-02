@@ -1,12 +1,12 @@
 import Card, { CardBody, CardHeader, CardSubtitle, CardTitle } from '@/ui/card'
 import Icon from '@/ui/icon'
 import cards from '@/lib/cards.json'
-import mastercardLogo from '@/assets/mastercard-logo.svg'
-import visaLogo from '@/assets/visa-logo.svg'
+import mastercard from '@/assets/logos/mastercard.svg'
+import visa from '@/assets/logos/visa.svg'
 
 const cardLogos: Record<string, string> = {
-  visa: visaLogo,
-  mastercard: mastercardLogo,
+  visa,
+  mastercard,
 }
 
 export default function Cards() {
