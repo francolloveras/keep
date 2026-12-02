@@ -17,8 +17,8 @@ function getServiceIcon(name: string): IconName {
   const normalizedName = name.toLowerCase()
 
   if (normalizedName.includes('internet')) return 'wifi'
-  if (normalizedName.includes('electricity')) return 'zap'
-  if (normalizedName.includes('water')) return 'droplet'
+  if (normalizedName.includes('electricidad')) return 'zap'
+  if (normalizedName.includes('agua')) return 'droplet'
 
   return 'tv'
 }
