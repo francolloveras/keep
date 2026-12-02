@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "Internet 600 Mbps",
+    "category": "Utilities",
+    "price": 50000,
+    "currency": "ARS"
+  },
+  {
+    "id": "2",
+    "name": "Electricity",
+    "category": "Utilities",
+    "price": 30000,
+    "currency": "ARS"
+  },
+  {
+    "id": "3",
+    "name": "Water",
+    "category": "Utilities",
+    "price": 15000,
+    "currency": "ARS"
+  },
+  {
+    "id": "4",
+    "name": "Netflix",
+    "category": "Entertainment",
+    "price": 15.99,
+    "currency": "USD"
+  },
+  {
+    "id": "5",
+    "name": "Spotify",
+    "category": "Music",
+    "price": 9.99,
+    "currency": "USD"
+  },
+  {
+    "id": "6",
+    "name": "Prime Video",
+    "category": "Entertainment",
+    "price": 12.99,
+    "currency": "USD"
+  }
+]

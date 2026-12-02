@@ -5,6 +5,7 @@ import {
   ChevronRight,
   CreditCard,
   DollarSign,
+  Droplet,
   Home,
   LogOut,
   Mail,
@@ -13,6 +14,8 @@ import {
   Settings,
   Tv,
   User,
+  Wifi,
+  Zap,
 } from 'lucide-react'
 
 export default function Icon({
@@ -43,6 +46,7 @@ const iconMap = {
   chevronRight: ChevronRight,
   creditCard: CreditCard,
   dollarSign: DollarSign,
+  droplet: Droplet,
   home: Home,
   logout: LogOut,
   mail: Mail,
@@ -51,4 +55,6 @@ const iconMap = {
   settings: Settings,
   tv: Tv,
   user: User,
+  wifi: Wifi,
+  zap: Zap,
 }
