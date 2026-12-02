@@ -9,7 +9,7 @@ import '@/main.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <div className="h-screen flex flex-col">
         <Header />
         <div className="mx-auto w-full max-w-lg space-y-4 px-4 py-6 md:max-w-2xl">
